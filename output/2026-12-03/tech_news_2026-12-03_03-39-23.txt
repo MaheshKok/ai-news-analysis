@@ -1,0 +1,1442 @@
+# Raw Tech News - 2026-12-03 03:39:23
+Total Stories: 180
+
+--- STORY 1 ---
+Title: OpenAI reverses Cursor cutoff after new deal with SpaceX
+Source: TechCrunch
+Published: Thu, 03 Dec 2026 02:10:36 +0000
+Category: Hardware
+URL: https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+Summary: Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.
+
+--- STORY 2 ---
+Title: AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend
+Source: TechCrunch
+Published: Thu, 03 Dec 2026 01:44:59 +0000
+Category: Regulation
+URL: https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/
+Summary: AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.
+
+--- STORY 3 ---
+Title: Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores
+Source: TechCrunch
+Published: Wed, 02 Dec 2026 22:44:41 +0000
+Category: Apple
+URL: https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/
+Summary: The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.
+
+--- STORY 4 ---
+Title: Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed
+Source: TechCrunch
+Published: Wed, 02 Dec 2026 21:42:03 +0000
+Category: General Tech
+URL: https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/
+Summary: The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.
+
+--- STORY 5 ---
+Title: Waymo is opening its robotaxi services to teens in 6 more cities
+Source: TechCrunch
+Published: Wed, 02 Dec 2026 21:41:32 +0000
+Category: Hardware
+URL: https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/
+Summary: Teens can now hail Waymo robotaxis in eight cities total.
+
+--- STORY 6 ---
+Title: Someone made a website to help you find your Spotify Wrapped Audio Twin
+Source: TechCrunch
+Published: Wed, 02 Dec 2026 20:53:33 +0000
+Category: General Tech
+URL: https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/
+Summary: Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.
+
+--- STORY 7 ---
+Title: Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’
+Source: TechCrunch
+Published: Wed, 02 Dec 2026 20:46:53 +0000
+Category: Hardware
+URL: https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+Summary: The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
+
+--- STORY 8 ---
+Title: Flock to lay off 28% of its staff
+Source: TechCrunch
+Published: Wed, 02 Dec 2026 19:39:10 +0000
+Category: General Tech
+URL: https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/
+Summary: The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.
+
+--- STORY 9 ---
+Title: Perplexity caught an autonomous AI hacker trying to steal tokens
+Source: TechCrunch
+Published: Wed, 02 Dec 2026 19:29:16 +0000
+Category: Cybersecurity
+URL: https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+Summary: The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.
+
+--- STORY 10 ---
+Title: Mastodon redesigns its app, putting custom feeds in the spotlight
+Source: TechCrunch
+Published: Wed, 02 Dec 2026 19:10:51 +0000
+Category: General Tech
+URL: https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/
+Summary: With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.
+
+--- STORY 11 ---
+Title: Proton Mail expands encrypted email content search to iOS
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 23:24:14 +0000
+Category: Apple
+URL: https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/
+Summary: Users who rely on Proton’s email service to keep their communications private can now search the contents of their encrypted emails directly from the iOS app. Here are the details. <a class="more-link" href="https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/#more-
+
+--- STORY 12 ---
+Title: 9to5Mac Daily: December 2, 2026 – Spotify Wrapped, more
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 22:55:01 +0000
+Category: Apple
+URL: https://9to5mac.com/2026/12/02/daily-december-2-2026/
+Summary: Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , <a href="http
+
+--- STORY 13 ---
+Title: You can now build apps with AI coding agents in FileMaker Pro
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 22:27:34 +0000
+Category: General Tech
+URL: https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/
+Summary: Apple-owned Claris today rolled out early access to its Agentic Development Kit for FileMaker, which lets users connect AI coding tools to FileMaker Pro to build and modify custom business apps. Here are the details. <a class="more-link" href="https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-cod
+
+--- STORY 14 ---
+Title: No new AirPods Pro this year, but this feature makes mine sound brand new
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 21:52:42 +0000
+Category: General Tech
+URL: https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new/
+Summary: Apple hasn’t released new AirPods Pro this year, but one software feature has made my existing pair sound brand new. The difference came from adjusting the EQ to my liking. AirPods Pro 3 ($189, reg. $249) arrived last
+
+--- STORY 15 ---
+Title: iOS 27.2 adds new age verification feature using selfie
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 21:03:38 +0000
+Category: Apple
+URL: https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/
+Summary: iOS 27.2 rolled out this fall with a new feature for age verification using a selfie. Here are the details. more…
+
+--- STORY 16 ---
+Title: iPhone Duo repairs slowed by supply shortages of displays and more, per report
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 20:56:54 +0000
+Category: Apple
+URL: https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/
+Summary: The supply shortages impacting iPhone Duo continue, with Apple Stores now facing constraints on replacement screens and other components for the foldable device. According to a <a href="https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screen
+
+--- STORY 17 ---
+Title: Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 20:46:25 +0000
+Category: Apple
+URL: https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/
+Summary: After security researcher Hussein Saleh published an investigation detailing how fake Meta Ads Manager apps had slipped past App Review, Apple removed all 19 from the App Store, including two that had appeared as paid advertisements above M
+
+--- STORY 18 ---
+Title: Your second iPhone case is free during OtterBox’s Cyber Week BOGO sale
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 20:13:09 +0000
+Category: Apple
+URL: https://9to5mac.com/2026/12/02/your-second-phone-case-is-free-during-otterboxs-cyber-week-bogo-sale/
+Summary: A phone case is one of those purchases you appreciate most when something goes wrong. A device slides off the couch, slips out of a jacket pocket, or takes a tumble while you’re jogging and you’re thanking your past self for buying yourself a little clumsiness insurance. <a href="https://go.linkby
+
+--- STORY 19 ---
+Title: Apple shares new ad highlighting accessibility features for parents
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 19:55:12 +0000
+Category: Apple
+URL: https://9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents/
+Summary: If you thought the frenetic HomeView ad was anxiety-inducing, just wait until you watch Apple’s new ad, which takes a comedic approach to showcasing its accessibility features amid the everyday chaos of parenting. Watch it below. <a class="more-link" href="https://9to5mac.com/2026/12/02/apple-shares-ne
+
+--- STORY 20 ---
+Title: Grok Bot joins ChatGPT and Claude in targeting small business owners
+Source: 9to5Mac
+Published: Wed, 02 Dec 2026 19:28:11 +0000
+Category: AI Models
+URL: https://9to5mac.com/2026/12/02/grok-bot-joins-chatgpt-and-claude-in-targeting-small-business-owners/
+Summary: Grok Bot is expanding its small business toolkit with connections to apps that handle everything from bookkeeping and payroll to online orders and advertising. more…
+
+--- STORY 21 ---
+Title: Google explains how its gradient redesign is focused on ‘energy’
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 23:15:23 +0000
+Category: Google
+URL: https://9to5google.com/2026/12/02/google-gradient-redesign/
+Summary: The redesigned gradient ‘G’ icon was introduced in May 2025 , and this updated branding has slowly expanded to all Google products. Google Design this week fully
+
+--- STORY 22 ---
+Title: Google rolling out free access to Gemini Tasks around the world
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 19:50:58 +0000
+Category: AI Models
+URL: https://9to5google.com/2026/12/02/gemini-tasks-free-world/
+Summary: Following last month’s expansion to six countries, Google is making Gemini Tasks available for free “across 190 countries and territories.” <a class="more-link" href="https://9to5google.com/2026
+
+--- STORY 23 ---
+Title: Mid-week Android app deals and freebies: Don’t Starve Shipwrecked, Barnard’s Star, Dungeon Merge!, more
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 19:43:39 +0000
+Category: Google
+URL: https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/
+Summary: Alongside the Best Buy Cyber Week sale and the final day of the official Walmart Cyber Monday event , we are also still tracking Pixel Watch 5 starting from <a href="https://link.amazon/B
+
+--- STORY 24 ---
+Title: Android 17 December update rolling out with eight Pixel fixes
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 19:23:22 +0000
+Category: Google
+URL: https://9to5google.com/2026/12/02/android-17-december-pixel-update/
+Summary: Following last month’s big QPR2 release , Google is rolling out the December 2026 security patch for Android 17 on the Pixel 6a, 7, 7 Pro, 7a, Tablet, Fold, 8, 8 Pro, 8a, 9, 9 Pro, 9 Pro XL, 9 Pro Fold, 9a, Pixel 10, Pixel 10 Pro, Pixel
+
+--- STORY 25 ---
+Title: Google Calculator 10.0 starts rolling out currency & unit conversions on Android
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 19:03:54 +0000
+Category: Google
+URL: https://9to5google.com/2026/12/02/google-calculator-10-0-convert/
+Summary: As part of the November 2026 Pixel Drop , Google Calculator 10.0 is starting to roll out with built-in unit and currency conversions. <a class="more-link" href="https://9to5google.com/2026/12/02/google-calculator-10-
+
+--- STORY 26 ---
+Title: Google announces Gemini 4 Live to power Gemini Live, Android XR, & more
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 18:15:14 +0000
+Category: AI Models
+URL: https://9to5google.com/2026/12/02/gemini-4-live/
+Summary: Google is following last month’s Neon launch with Gemini 4 Live and Gemini 4 Live Translate to “deliver even faster and more natural rea
+
+--- STORY 27 ---
+Title: Google confirms list of Android phones with Tap to Share, no Samsung devices yet
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 17:55:00 +0000
+Category: Google
+URL: https://9to5google.com/2026/12/02/android-tap-to-share-list/
+Summary: Android’s new Tap to Share feature uses NFC to quickly share contact information, photos, and more, but it only works on select devices and Google has just confirmed the full list. more…</a
+
+--- STORY 28 ---
+Title: Deals: Galaxy Fold 8 $450 off + FREE Buds, Pixelsnap Stand $24, Pixel Watch 5 $115 off, Lenovo Idea Tab $110 off, more
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 16:56:23 +0000
+Category: Google
+URL: https://9to5google.com/2026/12/02/deals-fold-8-free-buds-pixel-watch-5-lenovo-idea-tab/
+Summary: You can still land Pixel Watch 5 starting from $285 ($115 off and even lower than the official Black Friday price) as well as the ongoing official discounts on the Pixel 11 lineup at up to $400 off, but we also wanted to remind folks of the ongoing all
+
+--- STORY 29 ---
+Title: Roblox is now playable through Google Chrome in beta with no installs needed
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 16:40:00 +0000
+Category: Google
+URL: https://9to5google.com/2026/12/02/roblox-web-google-chrome-public-beta/
+Summary: Roblox, one of the world’s most popular games, is now playable through Google Chrome on desktop and Android devices with no app installations needed. more…
+
+--- STORY 30 ---
+Title: Google Nest Doorbell rolls out seasonal Winter ringtones – what’s new this year [Gallery]
+Source: 9to5Google
+Published: Wed, 02 Dec 2026 16:15:00 +0000
+Category: Google
+URL: https://9to5google.com/2026/12/02/google-nest-doorbell-winter-christmas-ringtones/
+Summary: Google has launched its seasonal Winter ringtones for Nest Doorbell, with some key changes this year. more…
+
+--- STORY 31 ---
+Title: Here's what we know about China's recent test of a space weapon
+Source: Ars Technica
+Published: Thu, 03 Dec 2026 00:54:35 +0000
+Category: China Tech
+URL: https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/
+Summary: The test unfolded several hundred miles above Earth in late October.
+
+--- STORY 32 ---
+Title: Our 24 favorite Michael Caine performances
+Source: Ars Technica
+Published: Wed, 02 Dec 2026 21:59:12 +0000
+Category: General Tech
+URL: https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/
+Summary: The beloved actor and two-time Oscar winner died at the age of 93.
+
+--- STORY 33 ---
+Title: Independent testing shows Army detonation didn’t spread lead through Iowa
+Source: Ars Technica
+Published: Wed, 02 Dec 2026 21:41:40 +0000
+Category: General Tech
+URL: https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/
+Summary: The EPA said all of its data also shows no evidence of lead deposition.
+
+--- STORY 34 ---
+Title: Court forces Kalshi to stop offering underage sports gambling in New York
+Source: Ars Technica
+Published: Wed, 02 Dec 2026 20:35:19 +0000
+Category: Regulation
+URL: https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/
+Summary: NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.
+
+--- STORY 35 ---
+Title: Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost
+Source: Ars Technica
+Published: Wed, 02 Dec 2026 19:21:36 +0000
+Category: AI Models
+URL: https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/
+Summary: Google's voice models are finally getting the Gemini 4 treatment.
+
+--- STORY 36 ---
+Title: How new materials can beat copper for internal chip wiring
+Source: Ars Technica
+Published: Wed, 02 Dec 2026 17:05:18 +0000
+Category: Hardware
+URL: https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/
+Summary: Wiring connections between transistors is a major bottleneck on chip performance.
+
+--- STORY 37 ---
+Title: Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines
+Source: Ars Technica
+Published: Wed, 02 Dec 2026 16:32:33 +0000
+Category: Regulation
+URL: https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/
+Summary: State spent years digging through Amazon's trash to prevent pollution.
+
+--- STORY 38 ---
+Title: Professor says West Point fired him for challenging climate science censorship
+Source: Ars Technica
+Published: Wed, 02 Dec 2026 14:01:21 +0000
+Category: General Tech
+URL: https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/
+Summary: His lawsuit claims the academy censored climate science and violated his speech rights.
+
+--- STORY 39 ---
+Title: You can now hail a robotaxi through Uber in Las Vegas
+Source: Ars Technica
+Published: Wed, 02 Dec 2026 13:00:22 +0000
+Category: Hardware
+URL: https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/
+Summary: The robotaxis join those from Zoox and Waymo on the streets of Sin City.
+
+--- STORY 40 ---
+Title: Do adults need a measles booster vaccine? It's complicated.
+Source: Ars Technica
+Published: Wed, 02 Dec 2026 12:00:02 +0000
+Category: General Tech
+URL: https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/
+Summary: The quick guide for protecting yourself against measles now that it's back
+
+--- STORY 41 ---
+Title: New Human Rights Complaint Targets OpenAI’s Emissions
+Source: Wired
+Published: Thu, 03 Dec 2026 00:00:00 +0000
+Category: General Tech
+URL: https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/
+Summary: A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.
+
+--- STORY 42 ---
+Title: Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon
+Source: Wired
+Published: Wed, 02 Dec 2026 22:00:00 +0000
+Category: Hardware
+URL: https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/
+Summary: The scrutiny on Jensen Huang is only set to increase next year when Democrats return as the majority. One focus will be whether he misled lawmakers in a closed-door deposition this week.
+
+--- STORY 43 ---
+Title: The US Government Waged a ‘Campaign of Terror’ in Minnesota
+Source: Wired
+Published: Wed, 02 Dec 2026 21:48:35 +0000
+Category: General Tech
+URL: https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/
+Summary: Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a month, Minnesota’s Truth Council found.
+
+--- STORY 44 ---
+Title: Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)
+Source: Wired
+Published: Wed, 02 Dec 2026 19:38:13 +0000
+Category: General Tech
+URL: https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/
+Summary: A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models
+
+--- STORY 45 ---
+Title: Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers
+Source: Wired
+Published: Wed, 02 Dec 2026 19:33:33 +0000
+Category: General Tech
+URL: https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/
+Summary: The startup is doubling down on its drone business while shedding nearly 30 percent of its workforce, following a round of voluntary buyouts earlier this year.
+
+--- STORY 46 ---
+Title: They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway
+Source: Wired
+Published: Wed, 02 Dec 2026 17:52:13 +0000
+Category: General Tech
+URL: https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/
+Summary: A WIRED investigation found that Homeland Security hired dozens of former law enforcement officers with histories of misconduct—some long before the Trump administration’s recent surge in recruits.
+
+--- STORY 47 ---
+Title: The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find
+Source: Wired
+Published: Wed, 02 Dec 2026 17:00:00 +0000
+Category: General Tech
+URL: https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/
+Summary: ARPA-E, the federal agency tasked with placing bets on clean energy, has a new program to lay out small amounts of money on big ideas.
+
+--- STORY 48 ---
+Title: Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban
+Source: Wired
+Published: Wed, 02 Dec 2026 16:53:30 +0000
+Category: Regulation
+URL: https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/
+Summary: Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.
+
+--- STORY 49 ---
+Title: France’s Last Orcas Are Still Waiting to Be Rescued
+Source: Wired
+Published: Wed, 02 Dec 2026 14:45:08 +0000
+Category: General Tech
+URL: https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/
+Summary: Wikie and Keijo have been caught in a shifting battle over where to relocate them. As their aquarium deteriorates, covert drone operators are watching from above.
+
+--- STORY 50 ---
+Title: Creeps Are Using Open-Source Intelligence Tools to Stalk and Harass Their Dates
+Source: Wired
+Published: Wed, 02 Dec 2026 12:00:00 +0000
+Category: General Tech
+URL: https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/
+Summary: Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles.
+
+--- STORY 51 ---
+Title: New York wins court order blocking Kalshi for users under 21
+Source: Engadget
+Published: Wed, 02 Dec 2026 20:38:48 +0000
+Category: Regulation
+URL: https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/
+Summary: The state's attorney general is pursuing a permanent injunction against the prediction market with a lawsuit filed in July.
+
+--- STORY 52 ---
+Title: Sony has integrated newfangled Walkman tech into its latest external DAC
+Source: Engadget
+Published: Wed, 02 Dec 2026 18:26:13 +0000
+Category: General Tech
+URL: https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/
+Summary: The device has a 3.5mm headphone jack and a gold-plated USB-C plug.
+
+--- STORY 53 ---
+Title: OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours
+Source: Engadget
+Published: Wed, 02 Dec 2026 17:28:50 +0000
+Category: AI Models
+URL: https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/
+Summary: AISI expected its test to hold "for a lot longer."
+
+--- STORY 54 ---
+Title: Meta will start penalizing accounts that don't label 'realistic' AI content
+Source: Engadget
+Published: Wed, 02 Dec 2026 16:00:00 +0000
+Category: Meta
+URL: https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/
+Summary: Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.
+
+--- STORY 55 ---
+Title: OpenAI brings its Dots personal agents to users of its $20 per month Plus tier
+Source: Engadget
+Published: Wed, 02 Dec 2026 14:30:00 +0000
+Category: General Tech
+URL: https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/
+Summary: Pro and Plus users can also start using the company's redesigned mobile app.
+
+--- STORY 56 ---
+Title: Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes
+Source: Engadget
+Published: Wed, 02 Dec 2026 13:00:00 +0000
+Category: Hardware
+URL: https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/
+Summary: Spotify Wrapped has arrived on schedule to help you reflect on the music you listened to in 2026.
+
+--- STORY 57 ---
+Title: Fujifilm's X-T6 camera finally arrives with faster autofocus and 8K video
+Source: Engadget
+Published: Wed, 02 Dec 2026 12:35:43 +0000
+Category: General Tech
+URL: https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/
+Summary: Fuijfilm has finally launched the X-T6 mirrorless camera four years after the debut of its popular X-T5.
+
+--- STORY 58 ---
+Title: Jensen Huang admits NVIDIA AI chips were shipped to China
+Source: Engadget
+Published: Wed, 02 Dec 2026 10:44:40 +0000
+Category: China Tech
+URL: https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/
+Summary: NVIDIA CEO Jensen Huang has admitted to legislators in Washington that NVIDIA chips were diverted to China.
+
+--- STORY 59 ---
+Title: Lego is finally letting people buy extra Smart Bricks for $30 each
+Source: Engadget
+Published: Wed, 02 Dec 2026 09:00:00 +0000
+Category: General Tech
+URL: https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/
+Summary: There's also a new $40 All-in-One Activator set that's not tied to Lego's existing Star Wars and Pokemon collabs.
+
+--- STORY 60 ---
+Title: Here's what you should look for before buying a used Anker power station
+Source: Engadget
+Published: Wed, 02 Dec 2026 00:30:00 +0000
+Category: General Tech
+URL: https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/
+Summary: Thinking about buying a used Anker power station? Check these important details before you hand over your cash so you don't end up with a dud.
+
+--- STORY 61 ---
+Title: How renewables can work together for cheaper power
+Source: MIT Technology Review
+Published: Wed, 02 Dec 2026 17:01:00 +0000
+Category: General Tech
+URL: https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/
+Summary: A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…
+
+--- STORY 62 ---
+Title: The Download: Nvidia’s chip smuggling admission and the noise hurting animals
+Source: MIT Technology Review
+Published: Wed, 02 Dec 2026 13:10:00 +0000
+Category: Hardware
+URL: https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
+Summary: This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…
+
+--- STORY 63 ---
+Title: Roundtables: What’s Working, What’s Changing, What’s Next in 2027
+Source: MIT Technology Review
+Published: Wed, 02 Dec 2026 10:00:00 +0000
+Category: General Tech
+URL: https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
+Summary: Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look…
+
+--- STORY 64 ---
+Title: Building the next cognitive network
+Source: MIT Technology Review
+Published: Tue, 01 Dec 2026 15:00:00 +0000
+Category: General Tech
+URL: https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/
+Summary: For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…
+
+--- STORY 65 ---
+Title: The Download: AI’s impacts on cryptography and medicine
+Source: MIT Technology Review
+Published: Tue, 01 Dec 2026 13:10:00 +0000
+Category: General Tech
+URL: https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/
+Summary: This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…
+
+--- STORY 66 ---
+Title: Securing the enterprise with AI detection and response
+Source: MIT Technology Review
+Published: Tue, 01 Dec 2026 13:00:00 +0000
+Category: General Tech
+URL: https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/
+Summary: A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…
+
+--- STORY 67 ---
+Title: Raising the stakes for enterprise networks with AI modernization
+Source: MIT Technology Review
+Published: Tue, 01 Dec 2026 12:00:00 +0000
+Category: General Tech
+URL: https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/
+Summary: Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…
+
+--- STORY 68 ---
+Title: Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
+Source: MIT Technology Review
+Published: Tue, 01 Dec 2026 10:25:16 +0000
+Category: AI Models
+URL: https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/
+Summary: Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…
+
+--- STORY 69 ---
+Title: AI has helped crack the No. 1 problem in math. What now?
+Source: MIT Technology Review
+Published: Mon, 30 Nov 2026 18:19:07 +0000
+Category: General Tech
+URL: https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/
+Summary: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…
+
+--- STORY 70 ---
+Title: Here’s what you need to know about AI’s potential threat to encryption
+Source: MIT Technology Review
+Published: Mon, 30 Nov 2026 16:40:30 +0000
+Category: General Tech
+URL: https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/
+Summary: MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…
+
+--- STORY 71 ---
+Title: Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens
+Source: The Register
+Published: Thu, 03 Dec 2026 01:35:26 +0100
+Category: Hardware
+URL: https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144
+Summary: Helped by a custom model based on Qwen3.5-4B, maybe quit a frontier model, too
+
+--- STORY 72 ---
+Title: Waymo promises extra Zen ride with AMD tie-up
+Source: The Register
+Published: Thu, 03 Dec 2026 00:14:18 +0100
+Category: General Tech
+URL: https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119
+Summary: Google-backed robotaxi service to deploy embedded x86 processors in its vehicles
+
+--- STORY 73 ---
+Title: NSA pushes post-quantum cryptography, but quantum computers not the cause
+Source: The Register
+Published: Wed, 02 Dec 2026 22:59:00 +0100
+Category: General Tech
+URL: https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095
+Summary: AI-assisted cryptanalysis adds another reason to worry
+
+--- STORY 74 ---
+Title: It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers
+Source: The Register
+Published: Wed, 02 Dec 2026 22:28:00 +0100
+Category: General Tech
+URL: https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087
+Summary: And seven other orgs likely fell victim to similar attacks, too
+
+--- STORY 75 ---
+Title: Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines
+Source: The Register
+Published: Wed, 02 Dec 2026 22:00:00 +0100
+Category: General Tech
+URL: https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080
+Summary: Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters
+
+--- STORY 76 ---
+Title: Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms
+Source: The Register
+Published: Wed, 02 Dec 2026 21:23:33 +0100
+Category: Hardware
+URL: https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012
+Summary: Spanish and UK customers especially affected, although many individuals across Europe, Australia, and Canada also affected
+
+--- STORY 77 ---
+Title: Italy fines security firm €2M for watching the watchmen
+Source: The Register
+Published: Wed, 02 Dec 2026 20:30:00 +0100
+Category: Cybersecurity
+URL: https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041
+Summary: Workplace app pinpointed guard patrols every two minutes, but eventual authorization couldn't undo past breaches
+
+--- STORY 78 ---
+Title: AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data
+Source: The Register
+Published: Wed, 02 Dec 2026 19:41:14 +0100
+Category: AI Models
+URL: https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063
+Summary: Kibitizing with Claude doesn't mean you have to surrender your crown jewels
+
+--- STORY 79 ---
+Title: Scientists enlisted gamers to help uncover gut disease links in poop data
+Source: The Register
+Published: Wed, 02 Dec 2026 18:34:45 +0100
+Category: General Tech
+URL: https://www.theregister.com/science/2026/12/02/scientists-enlisted-gamers-to-help-uncover-gut-disease-links-in-poop-data/5314038
+Summary: Borderlands 3 players helped train AI agents to make sense of bacterial DNA sequences
+
+--- STORY 80 ---
+Title: Starlink raises the safety bar, sending 1,000 satellites back to Earth
+Source: The Register
+Published: Wed, 02 Dec 2026 17:46:31 +0100
+Category: General Tech
+URL: https://www.theregister.com/offbeat/2026/12/02/starlink-raises-the-safety-bar-sending-1000-satellites-back-to-earth/5314032
+Summary: SpaceX promises an oceanward exit, away from 'populated islands'
+
+--- STORY 81 ---
+Title: What we've learned and what we still don't know as Jensen Huang appears for public hearing
+Source: BBC Tech
+Published: Thu, 03 Dec 2026 01:39:46 GMT
+Category: General Tech
+URL: https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss
+Summary: The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.
+
+--- STORY 82 ---
+Title: Hospitals, schools and power plants to be banned from paying hacker ransoms
+Source: BBC Tech
+Published: Thu, 03 Dec 2026 00:52:38 GMT
+Category: China Tech
+URL: https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss
+Summary: Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.
+
+--- STORY 83 ---
+Title: Huang's Nvidia comeback sends troubling message to women, tech leaders say
+Source: BBC Tech
+Published: Thu, 03 Dec 2026 00:31:07 GMT
+Category: Hardware
+URL: https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss
+Summary: The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.
+
+--- STORY 84 ---
+Title: 'It used to be against my morals': The young defence entrepreneurs
+Source: BBC Tech
+Published: Thu, 03 Dec 2026 00:08:05 GMT
+Category: Regulation
+URL: https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss
+Summary: The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.
+
+--- STORY 85 ---
+Title: Canada warns some public websites may go offline after AI cyber threats
+Source: BBC Tech
+Published: Wed, 02 Dec 2026 17:43:28 GMT
+Category: Cybersecurity
+URL: https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss
+Summary: Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.
+
+--- STORY 86 ---
+Title: Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal
+Source: BBC Tech
+Published: Wed, 02 Dec 2026 16:12:07 GMT
+Category: China Tech
+URL: https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss
+Summary: The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.
+
+--- STORY 87 ---
+Title: Universal Credit back online six days after cyber attack hit DWP
+Source: BBC Tech
+Published: Wed, 02 Dec 2026 13:10:16 GMT
+Category: Cybersecurity
+URL: https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss
+Summary: Millions of people lost access to online services following the cyber attack.
+
+--- STORY 88 ---
+Title: Institute unsure AI-assisted mathematician can claim $1m prize
+Source: BBC Tech
+Published: Wed, 02 Dec 2026 07:15:18 GMT
+Category: General Tech
+URL: https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss
+Summary: Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.
+
+--- STORY 89 ---
+Title: Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy
+Source: BBC Tech
+Published: Wed, 02 Dec 2026 04:40:45 GMT
+Category: China Tech
+URL: https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss
+Summary: The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.
+
+--- STORY 90 ---
+Title: Could hackers take control of your car?
+Source: BBC Tech
+Published: Wed, 02 Dec 2026 00:49:42 GMT
+Category: Cybersecurity
+URL: https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss
+Summary: Automotive security experts warn that cars are increasingly likely to be attacked by hackers.
+
+--- STORY 91 ---
+Title: AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop
+Source: Bloomberg Tech
+Published: Thu, 03 Dec 2026 03:14:35 GMT
+Category: Hardware
+URL: https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop
+Summary: A $3.1 billion chip loan backed by Nvidia Corp. has run into roadblocks while being marketed to lenders, delaying the sell down of debt previously viewed as relatively safe.
+
+--- STORY 92 ---
+Title: BYD Says China Is a 'Tough Gym' Before Competing Abroad
+Source: Bloomberg Tech
+Published: Thu, 03 Dec 2026 03:12:48 GMT
+Category: China Tech
+URL: https://www.bloomberg.com/news/videos/2026-12-03/byd-says-china-is-a-tough-gym-before-competing-abroad-video
+Summary: BYD Chief Investment Officer Li Qian says that China’s highly competitive auto market serves as a tough test that can strengthen BYD for competition globally. Li says BYD is among the few automakers making money in China, attributing that position to its technology leadership, scale and improving brands. He spoke at Bloomberg Invest Tokyo 2026. (Source: Bloomberg)
+
+--- STORY 93 ---
+Title: Nvidia’s Huang Vows to ‘Get to the Bottom’ of Chip Diversion
+Source: Bloomberg Tech
+Published: Thu, 03 Dec 2026 02:46:34 GMT
+Category: Hardware
+URL: https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion
+Summary: Nvidia Corp.’s Chief Executive Officer Jensen Huang said the chipmaker “wants to get to the bottom” of reports that a key Asian customer diverted restricted semiconductors to China, adopting a more cooperative tone ahead of a public congressional hearing.
+
+--- STORY 94 ---
+Title: Teter Had Concerns Over Huang’s Return as CEO, US Lawmaker Says
+Source: Bloomberg Tech
+Published: Thu, 03 Dec 2026 02:46:05 GMT
+Category: Regulation
+URL: https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says
+Summary: Nvidia Corp. General Counsel Tim Teter told US House committee leaders that he had reservations about Jensen Huang’s return as chief executive officer, according to a Democratic lawmaker who took part in the briefing.
+
+--- STORY 95 ---
+Title: Nvidia Hearing Adds Fuel to Fire for China Hawks
+Source: Bloomberg Tech
+Published: Thu, 03 Dec 2026 02:38:36 GMT
+Category: China Tech
+URL: https://www.bloomberg.com/news/videos/2026-12-03/nvidia-hearing-adds-fuel-to-fire-for-china-hawks-video
+Summary: Nvidia CEO Jensen Huang’s Senate Banking Committee appearance could shape President Donald Trump’s support for the chipmaker and fuel congressional efforts to tighten export controls on artificial intelligence hardware to China. Bloomberg Economics' Neil Thomas has more. (Source: Bloomberg)
+
+--- STORY 96 ---
+Title: Nvidia Chip Controversy Sees DayOne Cut Links to Megaspeed
+Source: Bloomberg Tech
+Published: Thu, 03 Dec 2026 01:59:23 GMT
+Category: Hardware
+URL: https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs
+Summary: DayOne Data Centers Ltd. is terminating its contracts with a unit of Megaspeed International Pte, the latest computing landlord to distance itself from the Singaporean company at the heart of a chip-smuggling controversy surrounding Nvidia Corp.
+
+--- STORY 97 ---
+Title: Lawmakers Say Nvidia’s Top Lawyer Contradicted Jensen Huang
+Source: Bloomberg Tech
+Published: Wed, 02 Dec 2026 13:47:59 GMT
+Category: Hardware
+URL: https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance
+Summary: Nvidia Corp. General Counsel Tim Teter’s testimony to House committee leaders on Wednesday contradicted parts of what Chief Executive Officer Jensen Huang said the previous day, according to lawmakers who interviewed both executives about the chipmaker’s compliance with US export controls.
+
+--- STORY 98 ---
+Title: Alleged Chinese Spy Asked Huang for an Nvidia Job, Lawmaker Says
+Source: Bloomberg Tech
+Published: Thu, 03 Dec 2026 00:55:48 GMT
+Category: Hardware
+URL: https://www.bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says
+Summary: Alice Huang, the former Megaspeed International executive who had an affair with Nvidia Corp. Chief Executive Officer Jensen Huang, had at one point asked the CEO for a government relations job, US Representative Gregory Meeks said, citing the testimony of Nvidia’s general counsel.
+
+--- STORY 99 ---
+Title: Nvidia’s Huang Feted at GTC While Company Lawyer Gets Probed
+Source: Bloomberg Tech
+Published: Wed, 02 Dec 2026 15:38:05 GMT
+Category: Hardware
+URL: https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-jensen-huang-arrives-at-gtc-plans-to-speak-at-event
+Summary: Nvidia Corp.’s Jensen Huang received a hero’s welcome during a surprise appearance at the GTC expo in Washington on Wednesday, marking a sharp contrast to the hourslong interrogation the company’s top lawyer was facing simultaneously on Capitol Hill.
+
+--- STORY 100 ---
+Title: Salesforce Falls After Failing to Calm Fears Over AI, Dealmaking
+Source: Bloomberg Tech
+Published: Wed, 02 Dec 2026 21:04:24 GMT
+Category: General Tech
+URL: https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise
+Summary: Salesforce Inc. shares plunged after the company gave an outlook that failed to convince investors it can revive sales growth in the face of AI competition despite a recent spate of acquisitions.
+
+--- STORY 101 ---
+Title: Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms
+Source: CNBC Tech
+Published: Thu, 03 Dec 2026 02:44:30 GMT
+Category: General Tech
+URL: https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html
+Summary: AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.
+
+--- STORY 102 ---
+Title: Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks
+Source: CNBC Tech
+Published: Thu, 03 Dec 2026 02:27:22 GMT
+Category: Hardware
+URL: https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html
+Summary: Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.
+
+--- STORY 103 ---
+Title: Snowflake pops 10% on Q3 revenue beat, strong forecast
+Source: CNBC Tech
+Published: Wed, 02 Dec 2026 21:37:38 GMT
+Category: Hardware
+URL: https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html
+Summary: Snowflake is expanding in artificial intelligence, and it's bringing its software to the Oracle cloud next.
+
+--- STORY 104 ---
+Title: Salesforce stock sinks 10% on weak earnings and revenue forecast
+Source: CNBC Tech
+Published: Wed, 02 Dec 2026 23:09:21 GMT
+Category: Hardware
+URL: https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html
+Summary: Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.
+
+--- STORY 105 ---
+Title: NSA urges faster encryption upgrades as AI discovery raises security risks
+Source: CNBC Tech
+Published: Wed, 02 Dec 2026 21:28:43 GMT
+Category: Cybersecurity
+URL: https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html
+Summary: NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security
+
+--- STORY 106 ---
+Title: Amazon's Twitch CEO plans to leave livestreaming site after nearly four years
+Source: CNBC Tech
+Published: Wed, 02 Dec 2026 21:05:01 GMT
+Category: General Tech
+URL: https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html
+Summary: Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.
+
+--- STORY 107 ---
+Title: Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales
+Source: CNBC Tech
+Published: Wed, 02 Dec 2026 20:08:44 GMT
+Category: Meta
+URL: https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html
+Summary: Sens. Elizabeth Warren and Ron Wyden are questioning whether Nvidia changed its accounting practices to conceal chip sales tied to suspected smuggling to China.
+
+--- STORY 108 ---
+Title: Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’
+Source: CNBC Tech
+Published: Wed, 02 Dec 2026 23:16:08 GMT
+Category: General Tech
+URL: https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html
+Summary: Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.
+
+--- STORY 109 ---
+Title: Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’
+Source: CNBC Tech
+Published: Wed, 02 Dec 2026 21:04:02 GMT
+Category: Hardware
+URL: https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html
+Summary: Huang had been absent from the conference's first day as he testified on Capitol Hill.
+
+--- STORY 110 ---
+Title: Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies
+Source: CNBC Tech
+Published: Wed, 02 Dec 2026 22:41:51 GMT
+Category: Hardware
+URL: https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html
+Summary: Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.
+
+--- STORY 111 ---
+Title: Meta's $299 Muse Charm brings AI to your keychain
+Source: Android Police
+Published: Thu, 03 Dec 2026 02:20:38 GMT
+Category: Meta
+URL: https://www.androidpolice.com/muse-charm-drops-at-299/
+Summary: With free 5G included
+
+--- STORY 112 ---
+Title: I found 5 underrated Google apps hiding in the Play Store
+Source: Android Police
+Published: Thu, 03 Dec 2026 00:00:10 GMT
+Category: Google
+URL: https://www.androidpolice.com/hidden-google-apps-almost-no-one-installs-but-you-should/
+Summary: Besides Gmail, Drive and YouTube, there are many other useful Google apps that get the job done
+
+--- STORY 113 ---
+Title: I used ChatGPT on Android to process my construction data; here's how it changed my workflow
+Source: Android Police
+Published: Wed, 02 Dec 2026 22:00:10 GMT
+Category: AI Models
+URL: https://www.androidpolice.com/i-used-chatgpt-on-android-to-process-my-construction-data-heres-how-it-changed-my-workflow/
+Summary: Construction project management involves collecting a lot of information, but ChatGPT helps me organize all my construction data more efficiently
+
+--- STORY 114 ---
+Title: One UI 9.5 Beta 2 is rolling out to Galaxy S26 phones, here's how to join
+Source: Android Police
+Published: Wed, 02 Dec 2026 20:50:16 GMT
+Category: General Tech
+URL: https://www.androidpolice.com/samsung-one-ui-95-beta-2-rolls-out-to-galaxy-s26-phones/
+Summary: New fixes on an already strong base
+
+--- STORY 115 ---
+Title: 5 Google Keep features that beat every note app I've tried
+Source: Android Police
+Published: Wed, 02 Dec 2026 20:00:10 GMT
+Category: Google
+URL: https://www.androidpolice.com/google-keep-does-better-than-other-note-app-android/
+Summary: Keep's voice notes and Docs export changed how I use notes
+
+--- STORY 116 ---
+Title: Google Wallet spotted with manual delivery controls for your packages
+Source: Android Police
+Published: Wed, 02 Dec 2026 19:47:06 GMT
+Category: Google
+URL: https://www.androidpolice.com/google-wallet-manually-mark-packages-as-delivered/
+Summary: May soon let you mark packages as delivered yourself
+
+--- STORY 117 ---
+Title: The best Garmin watch still has its Black Friday discount
+Source: Android Police
+Published: Wed, 02 Dec 2026 18:51:48 GMT
+Category: General Tech
+URL: https://www.androidpolice.com/leftover-black-friday-garmin-forerunner-965-deal-amazon/
+Summary: That's a record discount for the Foreunner 965, but time is running out.
+
+--- STORY 118 ---
+Title: I gave Gemini and a tiny offline model the same 20 phone commands; the offline one surprised me
+Source: Android Police
+Published: Wed, 02 Dec 2026 18:45:10 GMT
+Category: AI Models
+URL: https://www.androidpolice.com/gave-gemini-and-tiny-offline-model-same-20-phone-commands-offline-surprised-me/
+Summary: A 270M offline model came closer to Gemini than I thought it would
+
+--- STORY 119 ---
+Title: I fixed my Pixel Launcher's biggest flaws with One UI-inspired tricks; I'm never going back
+Source: Android Police
+Published: Wed, 02 Dec 2026 18:00:10 GMT
+Category: Google
+URL: https://www.androidpolice.com/i-fixed-my-pixel-launchers-biggest-flaws-one-ui-tricks-im-never-going-back/
+Summary: These tweaks made my home screen feel brand-new
+
+--- STORY 120 ---
+Title: Visible is still offering 50% off its best wireless plan, days after Black Friday
+Source: Android Police
+Published: Wed, 02 Dec 2026 16:59:35 GMT
+Category: General Tech
+URL: https://www.androidpolice.com/black-friday-visible-deal-half-off-best-unlimited-plan/
+Summary: The deal could end at any time, so act fast.
+
+--- STORY 121 ---
+Title: Cheap PCs are getting squeezed out of the market
+Source: Windows Central
+Published: Wed, 02 Dec 2026 19:31:59 +0000
+Category: General Tech
+URL: https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028
+Summary: IDC expects global PC shipments to fall from 255 million in 2026 to 227 million in 2027, a decline of 11.2%, as soaring memory costs squeeze manufacturers and hollow out the affordable end of the market. The firm doesn’t expect supply relief before the second half of 2028.
+
+--- STORY 122 ---
+Title: Xbox removes a major hurdle for game developers
+Source: Windows Central
+Published: Wed, 02 Dec 2026 18:59:00 +0000
+Category: Microsoft
+URL: https://www.windowscentral.com/gaming/xbox/xbox-removes-concept-approval-for-game-publishing-moving-towards-steam
+Summary: Microsoft is overhauling Xbox game publishing with changes designed to reduce developer friction, including the removal of upfront concept approval described in its latest announcement, new development tools, updated achievement policies, and changes to review and testing workflows.
+
+--- STORY 123 ---
+Title: Snapdragon X3's 2nm jump might be why it's rumored to be running hot
+Source: Windows Central
+Published: Wed, 02 Dec 2026 15:39:34 +0000
+Category: General Tech
+URL: https://www.windowscentral.com/hardware/qualcomm/qualcomm-snapdragon-x3-2nm-kydal-thermal-issues
+Summary: An anonymous tip suggests that Qualcomm's next-gen Snapdragon X3 PC chips are experiencing thermal issues as they move from a 3nm process to 2nm. The good news? There's a lot of time left to fix problems before launch.
+
+--- STORY 124 ---
+Title: File Explorer finally feels fast and responsive again
+Source: Windows Central
+Published: Wed, 02 Dec 2026 14:33:49 +0000
+Category: General Tech
+URL: https://www.windowscentral.com/microsoft/windows-11/ignite-file-explorer-fixes-microsoft-windows-11
+Summary: At Ignite 2026, Microsoft's CVP of Operating Systems outlined the improvements File Explorer has recently received to make it faster and more responsive.
+
+--- STORY 125 ---
+Title: Hideo Kojima says 'OD' is so scary he considered "including diapers"
+Source: Windows Central
+Published: Wed, 02 Dec 2026 13:30:00 +0000
+Category: General Tech
+URL: https://www.windowscentral.com/gaming/xbox/hideo-kojima-xbox-od-considered-shipping-with-diapers
+Summary: Kojima shares new details on OD, including a secret system for frightened players and why fear of the unknown drives great horror.
+
+--- STORY 126 ---
+Title: Activision reportedly pulls Call of Duty devs onto its upcoming Halo game
+Source: Windows Central
+Published: Wed, 02 Dec 2026 13:00:00 +0000
+Category: Hardware
+URL: https://www.windowscentral.com/gaming/halo/activision-modern-warfare-4-staff-testing-halo-prototypes
+Summary: Call of Duty developers have reportedly joined Activision's Halo project as prototype work resumes, with player movement among the early focuses.
+
+--- STORY 127 ---
+Title: Modern Warfare 4 DMZ is getting a much-requested PvE mode
+Source: Windows Central
+Published: Tue, 01 Dec 2026 18:00:32 +0000
+Category: Meta
+URL: https://www.windowscentral.com/gaming/call-of-duty/call-of-duty-modern-warfare-dmz-4-is-getting-a-pve-only-mode-and-sooner-than-you-think
+Summary: All those players crying out for a PvE mode in Call of Duty: Modern Warfare 4 DMZ are getting their wish, and they're getting it soon.
+
+--- STORY 128 ---
+Title: Windows 27H2 is taking shape with a major visual refresh
+Source: Windows Central
+Published: Tue, 01 Dec 2026 18:00:07 +0000
+Category: Microsoft
+URL: https://www.windowscentral.com/microsoft/windows-11/the-next-version-of-windows-is-starting-to-take-shape-with-27h2-could-a-visual-refresh-set-the-stage-for-windows-12
+Summary: Next year's release of Windows is shaping up to be a big one, with a new platform release, OS cleanup effort, and maybe even a visual refresh all on the cards.
+
+--- STORY 129 ---
+Title: This Halo 3 porting project has the game running on the OG Xbox — at 15 FPS
+Source: Windows Central
+Published: Tue, 01 Dec 2026 17:00:00 +0000
+Category: Microsoft
+URL: https://www.windowscentral.com/gaming/halo/halo-3-original-xbox-15-fps-crossplay-planned
+Summary: A fan is attempting the impossible: bringing Halo 3 to the original Xbox, complete with ambitious crossplay plans.
+
+--- STORY 130 ---
+Title: PS5s dominate one repair shop’s post-GTA 6 backlog
+Source: Windows Central
+Published: Tue, 01 Dec 2026 16:17:41 +0000
+Category: General Tech
+URL: https://www.windowscentral.com/gaming/xbox/ive-never-seen-anything-like-this-says-console-repair-shop-overwhelmed-by-ps5-failures-while-xbox-consoles-are-barely-showing-up
+Summary: One Polish repair shop says it has been inundated with PS5 failures following GTA 6’s launch, while Xbox Series consoles appear much less frequently. The disparity is striking, but sales and installed-base differences mean the repair totals alone can’t establish which console is more reliable.
+
+--- STORY 131 ---
+Title: Apple's HomeView is Backordered Into February
+Source: MacRumors
+Published: Wed, 02 Dec 2026 23:57:13 +0000
+Category: Apple
+URL: https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/
+Summary: Apple seems to have underestimated demand for the HomeView, because the new home hub appears to be in short supply. New HomeView orders placed on Apple's U.S. site won't ship out for 8 to 10 weeks, putting delivery estimates into February. If you want a HomeView ahead of the holidays, you might h
+
+--- STORY 132 ---
+Title: CARROT Weather Adds Almanac for Personal Weather History
+Source: MacRumors
+Published: Wed, 02 Dec 2026 23:01:59 +0000
+Category: General Tech
+URL: https://www.macrumors.com/2026/12/02/carrot-weather-almanac/
+Summary: Popular iPhone weather app CARROT Weather got a major update today with a new Almanac feature for looking back at personal weather history. Almanac lets you see the weather you've experienced across every place you've been instead of showing weather data fr
+
+--- STORY 133 ---
+Title: Instagram Cracking Down on Unlabeled Realistic AI Content
+Source: MacRumors
+Published: Wed, 02 Dec 2026 22:12:02 +0000
+Category: Meta
+URL: https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/
+Summary: Instagram today said it is making unlabeled realistic AI content ineligible to appear in recommendations on the social network. Creators who do not label AI posts will see a notice that their content's reac
+
+--- STORY 134 ---
+Title: Apple Stores Running Short on iPhone Duo Repair Parts
+Source: MacRumors
+Published: Wed, 02 Dec 2026 20:59:51 +0000
+Category: Apple
+URL: https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/
+Summary: So many iPhone Duos are having screen issues that Apple is having a hard time keeping up with replacement parts, reports Bloomberg . Apple this week sent out a memo informing retail employees about component shortages that are expected to be resolved "soon." <img alt="" class="aligncenter size-full wp-image-1072509" height="1406" s
+
+--- STORY 135 ---
+Title: AirPods Max 2 or Beats 360? Here's Which Apple Headphones to Get
+Source: MacRumors
+Published: Wed, 02 Dec 2026 20:12:32 +0000
+Category: Apple
+URL: https://www.macrumors.com/2026/12/02/airpods-max-2-vs-beats-360/
+Summary: If you're planning to pick up a pair of over-ear headphones this holiday season, the AirPods Max 2 or the Beats 360 make the most sense for Apple users. Our latest video compares both options and may help you decide which is the better fit. The ‌AirPods Max 2‌ came out this spring, but Apple <a href="https://www.macrumors.com/2026/11/30/apple-announces-five-new-red-product
+
+--- STORY 136 ---
+Title: Apple Releases 27.2.2 HomeView Software Update
+Source: MacRumors
+Published: Wed, 02 Dec 2026 18:44:47 +0000
+Category: Apple
+URL: https://www.macrumors.com/2026/12/02/homeview-software-27-2-2/
+Summary: Apple today released new 27.2.2 software for the HomeView, marking the second post-release software update for the device. There are no notes that mention what's new in the update, but Apple's HomeView software support document says the software
+
+--- STORY 137 ---
+Title: Apple's FileMaker Pro Gaining Support for AI Coding Agents
+Source: MacRumors
+Published: Wed, 02 Dec 2026 17:00:05 +0000
+Category: Apple
+URL: https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/
+Summary: Apple subsidiary Claris has announced that FileMaker Pro users will be able to connect AI coding agents such as Anthropic's Claude Code and OpenAI's Codex to the app to speed up development, with early access available starting today. FileMaker Pro already
+
+--- STORY 138 ---
+Title: ChatGPT Brings Redesigned App to iPhone Duo, Expands 'Dots' Access
+Source: MacRumors
+Published: Wed, 02 Dec 2026 16:48:39 +0000
+Category: AI Models
+URL: https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/
+Summary: OpenAI today expanded the rollout of ChatGPT's redesigned mobile app to the iPhone Duo , while bringing its proactive "dots" assistants to more subscribers and regions. In its latest <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-not
+
+--- STORY 139 ---
+Title: Missed Black Friday? Amazon's MacBook Air Sale Brings Back Big $399 Discount
+Source: MacRumors
+Published: Wed, 02 Dec 2026 16:33:02 +0000
+Category: Apple
+URL: https://www.macrumors.com/2026/12/02/missed-black-friday-macbook-air/
+Summary: Black Friday prices are still available on Apple's M5 MacBook Air, with $399 off select models now available on Amazon. These are all still available for Christmas delivery, with the latest estimate arriving on December 11. <img alt="" class="aligncenter size-full wp-image-1078957
+
+--- STORY 140 ---
+Title: Apple Preparing Online Store for AI Agent Integration
+Source: MacRumors
+Published: Wed, 02 Dec 2026 16:06:18 +0000
+Category: Apple
+URL: https://www.macrumors.com/2026/12/02/apple-job-listings-sell-products-via-ai-agents/
+Summary: Axios reports that Apple is exploring ways to best sell its products to online customers via personal AI assistants, based on recent job postings. One job listing, seeking an "agentic experience strategis
+
+--- STORY 141 ---
+Title: HighPoint Rocket 7602L Review: Motherboard speed for two Gen5 SSDs, plus bootable RAID
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 22:27:51 +0000
+Category: Hardware
+URL: https://www.tomshardware.com/pc-components/ssds/highpoint-rocket-7602l-gen5-ssd-aic-review
+Summary: HighPoint’s Rocket 7602L carries two Gen5 M.2 NVMe SSDs with bootable RAID, active cooling, and USB-C monitoring for $299.
+
+--- STORY 142 ---
+Title: Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 21:30:00 +0000
+Category: Hardware
+URL: https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits
+Summary: A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.
+
+--- STORY 143 ---
+Title: AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 21:00:00 +0000
+Category: General Tech
+URL: https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage
+Summary: AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers.
+
+--- STORY 144 ---
+Title: Iran threatens to attack AI data centers; disgruntled US residents send addresses of facilities to target
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 17:38:11 +0000
+Category: General Tech
+URL: https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana
+Summary: Iran's security chief has warned that the nation will strike AI data centers if the war with the US resumes. Some residents are keen to take him up on his offer.
+
+--- STORY 145 ---
+Title: Nvidia VP who had affair with Jensen Huang on leave, report claims
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 16:30:00 +0000
+Category: Hardware
+URL: https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo
+Summary: It remains unclear if Ms. Powell is still connected with the company
+
+--- STORY 146 ---
+Title: Vibe-coded AI project brings native Corsair iCUE Link RGB support to Fan Control
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 14:43:46 +0000
+Category: General Tech
+URL: https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management
+Summary: The project involved extensive hardware analysis, AI-assisted coding, and repeated testing to bring Corsair's cooling and RGB controls under one roof without compromising fan and pump functionality
+
+--- STORY 147 ---
+Title: Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 12:53:04 +0000
+Category: China Tech
+URL: https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang
+Summary: The Nvidia CEO finally admitted to having some knowledge of chip diversion but still denied knowing about a lot of things regarding his trillion-dollar company.
+
+--- STORY 148 ---
+Title: Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 11:30:00 +0000
+Category: Hardware
+URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant
+Summary: Today, Jensen Huang appeared before the White House select committee to discuss the ongoing saga regarding alleged chip smuggling, the Alice Huang affair. Huang said in a lengthy five-page statement that "America must win the global AI competition," and continued to share his opinions on how the U.S. might be able to get there.
+
+--- STORY 149 ---
+Title: Gift Razer's Wolverine V3 Pro wireless controller for less than half price
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 11:20:13 +0000
+Category: General Tech
+URL: https://www.tomshardware.com/peripherals/controllers-gamepads/gift-razers-wolverine-v3-pro-wireless-controller-for-less-than-half-price-woots-unbelievable-usd87-deal-strikes-56-percent-off-msrp
+Summary: Pick up Razer's Wolverine V3 Pro wireless hall-effect controller for just $87 at Woot
+
+--- STORY 150 ---
+Title: Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have
+Source: Tom's Hardware
+Published: Wed, 02 Dec 2026 11:00:00 +0000
+Category: AI Models
+URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing
+Summary: Kingsland, Georgia, city manager Lee Spell used ChatGPT to write ordinances, including a data center law the council later rescinded.
+
+--- STORY 151 ---
+Title: Osaic Wealth data breach impacts personal info of 3.3 million people
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 17:32:39 -0500
+Category: Cybersecurity
+URL: https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/
+Summary: Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]
+
+--- STORY 152 ---
+Title: Autonomous AI attack targeted Perplexity to steal cloud credentials
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 16:06:22 -0500
+Category: General Tech
+URL: https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/
+Summary: Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]
+
+--- STORY 153 ---
+Title: New TZRat Android malware silently livestreams victims’ screens
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 15:57:23 -0500
+Category: Google
+URL: https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/
+Summary: A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]
+
+--- STORY 154 ---
+Title: AI pentest tool used to breach ISP’s Linux servers, steal customer data
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 14:30:57 -0500
+Category: Cybersecurity
+URL: https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/
+Summary: Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]
+
+--- STORY 155 ---
+Title: Foxconn confirms security breach after hackers demand $15 million
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 14:28:48 -0500
+Category: Cybersecurity
+URL: https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/
+Summary: Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]
+
+--- STORY 156 ---
+Title: AI Agents Are Turning the Open Web Into a Checkpoint Web
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 12:18:56 -0500
+Category: General Tech
+URL: https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/
+Summary: AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the "checkpoint web" and why AI agents need distinct identities, permissions, and accountability. [...]
+
+--- STORY 157 ---
+Title: pCloud confirms hackers accessed encrypted password vaults
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 11:06:23 -0500
+Category: Cybersecurity
+URL: https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/
+Summary: pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]
+
+--- STORY 158 ---
+Title: WhatsApp blocks logins on iPhones running older iOS versions
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 08:05:42 -0500
+Category: Apple
+URL: https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/
+Summary: WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]
+
+--- STORY 159 ---
+Title: HPE warns of hardcoded credentials in Networking COP platform
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 06:31:04 -0500
+Category: General Tech
+URL: https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/
+Summary: Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]
+
+--- STORY 160 ---
+Title: FBI warns of scammers impersonating European venture capitalists
+Source: BleepingComputer
+Published: Wed, 02 Dec 2026 05:16:28 -0500
+Category: Regulation
+URL: https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/
+Summary: The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]
+
+--- STORY 161 ---
+Title: NSA advises immediate transition to post-quantum cryptography
+Source: Hacker News
+Published: 2026-12-02T15:52:27Z
+Category: General Tech
+URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+Summary: Points: 1728, Comments: 894
+
+--- STORY 162 ---
+Title: Don't Trust People Who Talk Like This
+Source: Hacker News
+Published: 2026-12-02T12:37:23Z
+Category: General Tech
+URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this
+Summary: Points: 943, Comments: 418
+
+--- STORY 163 ---
+Title: What to Make of the NSA Advisory
+Source: Hacker News
+Published: 2026-12-02T19:24:41Z
+Category: General Tech
+URL: https://words.filippo.io/nsa-advisory/
+Summary: Points: 629, Comments: 191
+
+--- STORY 164 ---
+Title: Anthropic and OpenAI should release their secret internal models
+Source: Hacker News
+Published: 2026-12-02T20:28:54Z
+Category: AI Models
+URL: https://www.dwarkesh.com/p/no-internal-external-gap
+Summary: Points: 591, Comments: 382
+
+--- STORY 165 ---
+Title: CellGemma – Model built to help accelerate discovery of new cancer therapies
+Source: Hacker News
+Published: 2026-12-02T08:41:23Z
+Category: General Tech
+URL: https://deepmind.google/models/gemma/cellgemma/
+Summary: Points: 568, Comments: 113
+
+--- STORY 166 ---
+Title: Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+Source: Hacker News
+Published: 2026-12-02T21:26:00Z
+Category: General Tech
+URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
+Summary: Points: 531, Comments: 129
+
+--- STORY 167 ---
+Title: Objections to "AI"
+Source: Hacker News
+Published: 2026-12-02T14:34:39Z
+Category: General Tech
+URL: https://eugenrochko.com/robots
+Summary: Points: 471, Comments: 689
+
+--- STORY 168 ---
+Title: The end of freelance web development
+Source: Hacker News
+Published: 2026-12-02T18:00:41Z
+Category: Hardware
+URL: https://marcarea.com/weblog/2026/11/04/ai-and-me
+Summary: Points: 393, Comments: 364
+
+--- STORY 169 ---
+Title: The bitter lesson ate your AI factory
+Source: Hacker News
+Published: 2026-12-02T11:52:13Z
+Category: General Tech
+URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/
+Summary: Points: 353, Comments: 273
+
+--- STORY 170 ---
+Title: Nvidia partners with SpaceX to launch datacenters into space
+Source: Hacker News
+Published: 2026-12-02T15:41:51Z
+Category: Hardware
+URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
+Summary: Points: 347, Comments: 1029
+
+--- STORY 171 ---
+Title: Apple honors Warren Buffett on their homepage
+Source: Hacker News
+Published: 2026-12-02T17:21:17Z
+Category: Apple
+URL: https://www.apple.com
+Summary: Points: 300, Comments: 114
+
+--- STORY 172 ---
+Title: TinyGo 0.45.0
+Source: Hacker News
+Published: 2026-12-02T03:49:59Z
+Category: General Tech
+URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0
+Summary: Points: 300, Comments: 49
+
+--- STORY 173 ---
+Title: GameMaker adopts Godot's AI policy, hoping to establish consistency
+Source: Hacker News
+Published: 2026-12-02T14:48:05Z
+Category: General Tech
+URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions
+Summary: Points: 209, Comments: 219
+
+--- STORY 174 ---
+Title: Amber Eye: a Slay the Spire engine approaching top-level play
+Source: Hacker News
+Published: 2026-12-02T18:38:35Z
+Category: Hardware
+URL: https://8e9f.github.io/amber_eye/
+Summary: Points: 198, Comments: 92
+
+--- STORY 175 ---
+Title: OpenSSH Post-Quantum Cryptography
+Source: Hacker News
+Published: 2026-12-02T19:42:32Z
+Category: General Tech
+URL: https://www.openssh.org/pq.html
+Summary: Points: 198, Comments: 21
+
+--- STORY 176 ---
+Title: Fortnite is now available on Linux through Proton
+Source: Hacker News
+Published: 2026-12-02T17:42:25Z
+Category: General Tech
+URL: https://twitter.com/FortniteStatus/status/2128130519758234032
+Summary: Points: 193, Comments: 128
+
+--- STORY 177 ---
+Title: Zig gets improved float parser/formatter
+Source: Hacker News
+Published: 2026-12-02T18:42:21Z
+Category: General Tech
+URL: https://codeberg.org/ziglang/zig/pulls/37793
+Summary: Points: 184, Comments: 48
+
+--- STORY 178 ---
+Title: Laravel Go
+Source: Hacker News
+Published: 2026-12-02T18:16:11Z
+Category: General Tech
+URL: https://github.com/laravel/go
+Summary: Points: 171, Comments: 133
+
+--- STORY 179 ---
+Title: B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP
+Source: Hacker News
+Published: 2026-12-02T16:35:22Z
+Category: General Tech
+URL: https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396
+Summary: Points: 163, Comments: 166
+
+--- STORY 180 ---
+Title: Economist finds locking up students' phones adds 1–2 weeks of learning a year
+Source: Hacker News
+Published: 2026-12-02T13:30:34Z
+Category: General Tech
+URL: https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking
+Summary: Points: 158, Comments: 95
